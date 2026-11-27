@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>purple|buzz</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  </head>
+  <body>
+    <header class="top-0 sticky z-50 bg-white">
+      <nav
+        class="flex justify-between items-center text-center h-[70px] shadow-2xl shadow-[rgba(0,0,0,.15)]"
+      >
+        <!-- medium screen -->
+        <div class="hidden md:flex w-full justify-center">
+          <div class="">
+            <a
+              href=""
+              class="text-2xl font-semibold pl-4 lg:pl-10 xl:pl-36 flex items-center text-center"
+            >
+              <img
+                src="./img/apple-icon.png "
+                class="h-6 w-6 items-center flex"
+                alt=""
+              />
+              Purple <span class="text-[#4232c2]">Buzz</span>
+            </a>
+          </div>
+          <div
+            class="flex items-center text-center justify-center gap-2 lg:gap-6 xl:gap-14 pl-4 lg:pl-10 xl:pl-28 text-[rgba(0,0,0,.55)] text-[16px]"
+          >
+            <a
+              href="./index.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+              >Home
+            </a>
+            <a
+              href="./about.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+            >
+              About
+            </a>
+            <a
+              href="./work.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+            >
+              Work
+            </a>
+            <a
+              href="./pricing.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+            >
+              Pricing
+            </a>
+            <a
+              href="./contact.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+            >
+              Contact
+            </a>
+          </div>
+          <!-- nav-icons -->
+          <div
+            class="flex items-center gap-4 lg:gap-6 xl:gap-8 pl-4 lg:pl-6 xl:pl-16 text-xl text-[#4232c2]"
+          >
+            <a href=""><i class="fa-regular fa-bell"></i></a>
+            <a href=""><i class="fa-solid fa-gear"></i></a>
+            <a href=""><i class="fa-regular fa-circle-user"></i></a>
+          </div>
+        </div>
+        <!-- mobile  -->
+        <div class="md:hidden flex justify-between w-full z-50 pr-6">
+          <div class="">
+            <a
+              href=""
+              class="text-2xl font-semibold pl-6 flex items-center text-center"
+            >
+              <img
+                src="./img/apple-icon.png "
+                class="h-6 w-6 items-center flex"
+                alt=""
+              />
+              Purple <span class="text-[#4232c2]">Buzz</span>
+            </a>
+          </div>
+          <div class="flex">
+            <button
+              id="menuBtn"
+              class="text-2xl text-[rgba(0,0,0,.55)] md:hidden"
+            >
+              ☰
+            </button>
+          </div>
+        </div>
+      </nav>
+      <!-- mobile menu -->
+      <div
+        id="mobileMenu"
+        class="hidden md:hidden flex-col items-center gap-4 py-6 text-[rgba(0,0,0,.55)] text-[16px]"
+      >
+        <a
+          href="./index.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          Home
+        </a>
+        <a
+          href="./about.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          About
+        </a>
+        <a
+          href="./work.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          Work
+        </a>
+        <a
+          href="./pricing.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          Pricing
+        </a>
+        <a
+          href="./contact.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          Contact
+        </a>
+        <!-- nav-icons -->
+        <div
+          class="flex items-center justify-around w-full mt-4 text-xl text-[#4232c2]"
+        >
+          <a href=""><i class="fa-regular fa-bell"></i></a>
+          <a href=""><i class="fa-solid fa-gear"></i></a>
+          <a href=""><i class="fa-regular fa-circle-user"></i></a>
+        </div>
+      </div>
+    </header>
+    <!-- about -->
+    <section class="bg-[#f8f9ff]">
+      <div
+        class="max-w-[1120px] mx-auto px-6 py-16 flex flex-col md:flex-row items-center justify-between gap-12"
+      >
+        <div class="md:w-1/2">
+          <h1 class="text-4xl font-bold text-[#4232c2]">About Us</h1>
+          <div class="w-[150px] h-1 bg-[#6366f1] mt-6"></div>
+          <div class="mt-8 text-[16px] leading-relaxed text-[rgba(0,0,0,.75)]">
+            <p>
+              Vector illustration credit goes to
+              <a href="" class="text-[#4232c2] underline">FreePik</a> website.
+              Purple Buzz is provided by TemplateMo. Lorem ipsum dolor sit amet,
+              consectetur.
+            </p>
+          </div>
+        </div>
+        <div class="md:w-1/2">
+          <img src="./img/banner-img-02.svg" class="w-full" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- team -->
+    <section class="bg-white">
+      <div
+        class="max-w-[1120px] mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-12"
+      >
+        <div class="md:w-1/4">
+          <h1 class="text-4xl font-bold text-[#212529]">Our Team</h1>
+          <div class="w-[150px] h-1 bg-[#6366f1] mt-6"></div>
+          <div class="mt-8 text-[16px] leading-relaxed text-[rgba(0,0,0,.55)]">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="md:w-3/4 grid grid-cols-1 sm:grid-cols-3 gap-12 justify-items-center"
+        >
+          <!-- member 1 -->
+          <div class="text-center text-[16px] text-[rgba(0,0,0,.55)]">
+            <img
+              src="./img/team-01.jpg"
+              class="w-[207px] h-[207px] rounded-full object-cover mx-auto"
+              alt=""
+            />
+            <div class="mt-12">
+              <p>John Doe</p>
+              <p>Business Development</p>
+            </div>
+          </div>
+
+          <!-- member 2 -->
+          <div class="text-center text-[16px] text-[rgba(0,0,0,.55)]">
+            <img
+              src="./img/team-02.jpg"
+              class="w-[207px] h-[207px] rounded-full object-cover mx-auto"
+              alt=""
+            />
+            <div class="mt-12">
+              <p>Jane Doe</p>
+              <p>Media Development</p>
+            </div>
+          </div>
+
+          <!-- member 3 -->
+          <div class="text-center text-[16px] text-[rgba(0,0,0,.55)]">
+            <img
+              src="./img/team-03.jpg"
+              class="w-[207px] h-[207px] rounded-full object-cover mx-auto"
+              alt=""
+            />
+            <div class="mt-12">
+              <p>Sam</p>
+              <p>Developer</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- partner -->
+    <section class="bg-[#6366f1] text-white">
+      <div class="max-w-[1120px] mx-auto px-6 py-16">
+        <h1 class="text-center text-3xl">Our Partner</h1>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-14">
+          <div
+            class="bg-white/10 rounded h-[177px] flex items-center justify-center text-6xl"
+          >
+            <i class="fa-solid fa-building"></i>
+          </div>
+          <div
+            class="bg-white/10 rounded h-[177px] flex items-center justify-center text-6xl"
+          >
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <div
+            class="bg-white/10 rounded h-[177px] flex items-center justify-center text-6xl"
+          >
+            <i class="fa-solid fa-bolt"></i>
+          </div>
+          <div
+            class="bg-white/10 rounded h-[177px] flex items-center justify-center text-6xl"
+          >
+            <i class="fa-solid fa-spa"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- creative -->
+    <section>
+      <div class="max-w-[1120px] mx-auto px-6 py-16">
+        <h1 class="text-4xl font-bold text-[#212529]">
+          Creative &amp; Make Perfect
+        </h1>
+        <div class="flex flex-col md:flex-row gap-12 mt-14">
+          <div
+            class="md:w-1/2 text-[16px] leading-relaxed text-[rgba(0,0,0,.55)]"
+          >
+            <p class="md:max-w-[300px]">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis
+              ipsum suspendisse ultrices gravida Risus.
+            </p>
+          </div>
+          <div class="md:w-1/2 flex flex-col gap-3">
+            <div>
+              <div class="flex text-[#212529]">
+                <span class="w-1/2 text-xl font-semibold">Development</span>
+                <span class="text-[16px]">66%</span>
+              </div>
+              <div class="h-2 bg-[#e9ecef] rounded-full mt-1">
+                <div class="h-2 w-[66%] bg-[#4232c2] rounded-full"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex text-[#212529]">
+                <span class="w-1/2 text-xl font-semibold">Design</span>
+                <span class="text-[16px]">90%</span>
+              </div>
+              <div class="h-2 bg-[#e9ecef] rounded-full mt-1">
+                <div class="h-2 w-[90%] bg-[#4232c2] rounded-full"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex text-[#212529]">
+                <span class="w-1/2 text-xl font-semibold">Marketing</span>
+                <span class="text-[16px]">74%</span>
+              </div>
+              <div class="h-2 bg-[#e9ecef] rounded-full mt-1">
+                <div class="h-2 w-[74%] bg-[#4232c2] rounded-full"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- why choose us -->
+    <section class="relative bg-[#efeffc] md:bg-white">
+      <div
+        class="hidden md:block absolute left-0 right-0 bottom-0 h-[225px] bg-[#efeffc]"
+      ></div>
+      <div
+        class="relative max-w-[1120px] mx-auto px-6 pt-12 md:pt-16 flex flex-col md:flex-row items-center md:items-end gap-12"
+      >
+        <div class="md:w-1/2">
+          <img src="./img/why-choose-us.svg" class="w-full" alt="" />
+        </div>
+        <div
+          class="md:w-1/2 md:h-[225px] flex flex-col justify-center pb-12 md:pb-0"
+        >
+          <h1 class="text-4xl font-bold text-[#212529]">Why you choose us?</h1>
+          <div class="mt-6 text-[16px] leading-relaxed text-[rgba(0,0,0,.55)]">
+            <p>
+              You are allowed to download and use this Purple Buzz template for
+              your websites. You are
+              <span class="text-[#212529]">not allowed</span> to re-distribute
+              this template ZIP file on other template websites. It is quite
+              easy to simply copy and repost the ZIP file on any
+              <a href="" class="text-[#4232c2] underline"
+                >Free CSS collection</a
+              >
+              websites.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- vision mission goal -->
+    <section>
+      <div
+        class="max-w-[1120px] mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-3 gap-12 text-center"
+      >
+        <div>
+          <div
+            class="w-[128px] h-[106px] mx-auto bg-[#6366f1] rounded-2xl shadow-2xl shadow-[rgba(0,0,0,.25)] flex items-center justify-center text-5xl text-white"
+          >
+            <i class="fa-solid fa-lightbulb"></i>
+          </div>
+          <h3 class="text-3xl font-light text-[#212529] mt-8">Our Vision</h3>
+          <p
+            class="mt-6 text-[16px] leading-relaxed text-[rgba(0,0,0,.65)] max-w-[360px] mx-auto"
+          >
+            Incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse
+            commodo viverra.
+          </p>
+        </div>
+        <div>
+          <div
+            class="w-[128px] h-[106px] mx-auto bg-[#6366f1] rounded-2xl shadow-2xl shadow-[rgba(0,0,0,.25)] flex items-center justify-center text-5xl text-white"
+          >
+            <i class="fa-solid fa-rotate-right"></i>
+          </div>
+          <h3 class="text-3xl font-light text-[#212529] mt-8">Our Mission</h3>
+          <p
+            class="mt-6 text-[16px] leading-relaxed text-[rgba(0,0,0,.65)] max-w-[360px] mx-auto"
+          >
+            Eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam quis.
+          </p>
+        </div>
+        <div>
+          <div
+            class="w-[128px] h-[106px] mx-auto bg-[#6366f1] rounded-2xl shadow-2xl shadow-[rgba(0,0,0,.25)] flex items-center justify-center text-5xl text-white"
+          >
+            <i class="fa-solid fa-square-check"></i>
+          </div>
+          <h3 class="text-3xl font-light text-[#212529] mt-8">Our Goal</h3>
+          <p
+            class="mt-6 text-[16px] leading-relaxed text-[rgba(0,0,0,.65)] max-w-[360px] mx-auto"
+          >
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+            eiusmod tempor.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- newsletter -->
+    <section class="bg-[#f8f9ff]">
+      <div class="max-w-[1120px] mx-auto px-6 py-16 text-center">
+        <h1 class="text-4xl font-bold text-[#212529]">
+          Stay up to date with us
+        </h1>
+        <div class="flex max-w-[540px] mx-auto mt-8">
+          <input
+            type="email"
+            placeholder="Your Email"
+            class="flex-1 min-w-0 border border-[#ced4da] rounded-l-full px-4 py-3 text-xl outline-none"
+          />
+          <button
+            class="bg-[#6366f1] text-white text-xl rounded-r-full px-6 py-3"
+          >
+            Subscribe
+          </button>
+        </div>
+        <div
+          class="max-w-[540px] mx-auto mt-6 text-[16px] leading-relaxed text-[rgba(0,0,0,.65)]"
+        >
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt labore et dolore magna aliqua.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- footer -->
+    <footer class="bg-[#6366f1] text-white">
+      <div
+        class="max-w-[1120px] mx-auto px-6 lg:px-14 xl:px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10"
+      >
+        <div>
+          <a href="" class="text-xl font-semibold flex items-center gap-2">
+            <i class="fa-regular fa-building"></i>
+            Purple <span class="font-bold">Buzz</span>
+          </a>
+          <p class="mt-6 text-[16px] leading-relaxed">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+            eiusmod tempor incididunt ut.
+          </p>
+          <div class="flex gap-4 mt-6 text-3xl">
+            <a href=""><i class="fa-brands fa-square-facebook"></i></a>
+            <a href=""><i class="fa-brands fa-linkedin"></i></a>
+            <a href=""><i class="fa-brands fa-square-whatsapp"></i></a>
+            <a href=""><i class="fa-brands fa-flickr"></i></a>
+            <a href=""><i class="fa-brands fa-m"></i></a>
+          </div>
+        </div>
+
+        <!-- company -->
+        <div>
+          <h3 class="text-2xl">Our Company</h3>
+          <div class="flex flex-col gap-2 mt-5">
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Home</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>About Us</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Work</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Price</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Contact</a
+            >
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-2xl">Our Works</h3>
+          <div class="flex flex-col gap-2 mt-5">
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Branding</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Business</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Marketing</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Social
+              Media</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Digital
+              Solution</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Graphic</a
+            >
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-2xl">For Client</h3>
+          <div class="flex flex-col gap-2 mt-5">
+            <a href=""
+              ><i class="fa-solid fa-phone text-sm mr-2"></i>010-020-0340</a
+            >
+            <a href=""
+              ><i class="fa-regular fa-envelope text-sm mr-2"></i
+              >info@company.com</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-[#4232c2]">
+        <div
+          class="max-w-[1120px] mx-auto px-6 lg:px-14 xl:px-6 h-[77px] flex flex-col sm:flex-row justify-center sm:justify-between items-center text-[16px]"
+        >
+          <p>© Copyright 2021 Purple Buzz Company. All Rights Reserved.</p>
+          <p>Designed by <span class="font-semibold">Code.den.io</span></p>
+        </div>
+      </div>
+    </footer>
+      <script src="./script.js"></script>
+  </body>
+</html>

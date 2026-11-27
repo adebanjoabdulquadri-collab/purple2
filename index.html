@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>purple</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  </head>
+  <body class="">
+    <header class="top-0 sticky z-50 bg-white">
+      <nav
+        class="flex justify-between items-center text-center h-[70px] shadow-2xl shadow-[rgba(0,0,0,.15)]"
+      >
+        <!-- medium screen -->
+        <div class="hidden md:flex w-full justify-center">
+          <div class="">
+            <a
+              href=""
+              class="text-2xl font-semibold pl-4 lg:pl-10 xl:pl-36 flex items-center text-center"
+            >
+              <img
+                src="./img/apple-icon.png "
+                class="h-6 w-6 items-center flex"
+                alt=""
+              />
+              Purple <span class="text-[#4232c2]">Buzz</span>
+            </a>
+          </div>
+          <div
+            class="flex items-center text-center justify-center gap-2 lg:gap-6 xl:gap-14 pl-4 lg:pl-10 xl:pl-28 text-[rgba(0,0,0,.55)] text-[16px]"
+          >
+            <a
+              href="./index.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+              >Home
+            </a>
+            <a
+              href="./about.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+            >
+              About
+            </a>
+            <a
+              href="./work.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+            >
+              Work
+            </a>
+            <a
+              href="./pricing.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+            >
+              Pricing
+            </a>
+            <a
+              href="./contact.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+            >
+              Contact
+            </a>
+          </div>
+          <!-- nav-icons -->
+          <div
+            class="flex items-center gap-4 lg:gap-6 xl:gap-8 pl-4 lg:pl-6 xl:pl-16 text-xl text-[#4232c2]"
+          >
+            <a href=""><i class="fa-regular fa-bell"></i></a>
+            <a href=""><i class="fa-solid fa-gear"></i></a>
+            <a href=""><i class="fa-regular fa-circle-user"></i></a>
+          </div>
+        </div>
+        <!-- mobile  -->
+        <div class="md:hidden flex justify-between w-full z-50 pr-6">
+          <div class="">
+            <a
+              href=""
+              class="text-2xl font-semibold pl-6 flex items-center text-center"
+            >
+              <img
+                src="./img/apple-icon.png "
+                class="h-6 w-6 items-center flex"
+                alt=""
+              />
+              Purple <span class="text-[#4232c2]">Buzz</span>
+            </a>
+          </div>
+          <div class="flex">
+            <button
+              id="menuBtn"
+              class="text-2xl text-[rgba(0,0,0,.55)] md:hidden"
+            >
+              ☰
+            </button>
+          </div>
+        </div>
+      </nav>
+      <!-- mobile menu -->
+      <div
+        id="mobileMenu"
+        class="hidden md:hidden flex-col items-center gap-4 py-6 text-[rgba(0,0,0,.55)] text-[16px]"
+      >
+        <a
+          href="./index.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          Home
+        </a>
+        <a
+          href="./about.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          About
+        </a>
+        <a
+          href="./work.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          Work
+        </a>
+        <a
+          href="./pricing.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          Pricing
+        </a>
+        <a
+          href="./contact.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          Contact
+        </a>
+        <!-- nav-icons -->
+        <div
+          class="flex items-center justify-around w-full mt-4 text-xl text-[#4232c2]"
+        >
+          <a href=""><i class="fa-regular fa-bell"></i></a>
+          <a href=""><i class="fa-solid fa-gear"></i></a>
+          <a href=""><i class="fa-regular fa-circle-user"></i></a>
+        </div>
+      </div>
+    </header>
+    <!-- hero -->
+
+    <section
+      class="bg-[url('/img/banner-bg-01.jpg')] bg-cover bg-center min-h-[400px] flex items-center justify-center"
+    >
+      <div class="w-full flex justify-center flex-col md:pt-20 md:pl-16">
+        <div class="overflow-hidden rounded-md bg-inherit">
+          <div id="track" class="flex transition duration-1000">
+            <!-- content  1-->
+            <div class="w-full shrink-0">
+              <h1
+                class="text-4xl md:text-6xl font-light leading-tight text-[#6366f1]"
+              >
+                Develop <span class="font-semibold">Strategies</span> for your
+                business
+              </h1>
+              <div class="w-[150px] h-1 bg-[#6366f1] mt-8"></div>
+              <p
+                class="mt-8 max-w-[880px] text-[15px] leading-relaxed text-[rgba(0,0,0,.55)]"
+              >
+                Purple Buzz is a corporate HTML template with Bootstrap 5 Beta
+                1. This CSS template is 100% free to download provided by
+                <a href="" class="text-[#4232c2] underline">TemplateMo</a>.
+                Total 6 HTML pages included in this template. Icon fonts by
+                <a href="" class="text-[#4232c2] underline">Boxicons</a>. Photos
+                are from
+                <a href="" class="text-[#4232c2] underline">Unsplash</a> and
+                <a href="" class="text-[#4232c2] underline">Icons 8</a>.
+              </p>
+              <div class="mt-8">
+                <a
+                  href=""
+                  class="inline-block border border-[#4232c2] text-[#4232c2] rounded-full px-8 py-3 text-[16px]"
+                >
+                  Get Started
+                </a>
+              </div>
+            </div>
+            <!-- slide 2 -->
+            <div class="w-full shrink-0">
+              <h1
+                class="text-4xl md:text-6xl font-light leading-tight text-[#6366f1]"
+              >
+                develop
+                <span class="font-semibold">Strategies</span> for your business
+              </h1>
+              <div class="w-[150px] h-1 bg-[#6366f1] mt-8"></div>
+              <p
+                class="mt-8 max-w-[880px] text-[15px] leading-relaxed text-[rgba(0,0,0,.55)]"
+              >
+                Purple Buzz is a corporate HTML template with Bootstrap 5 Beta
+                1. This CSS template is 100% free to download provided by
+                <a href="" class="text-[#4232c2] underline">TemplateMo</a>.
+                Total 6 HTML pages included in this template. Icon fonts by
+                <a href="" class="text-[#4232c2] underline">Boxicons</a>. Photos
+                are from
+                <a href="" class="text-[#4232c2] underline">Unsplash</a> and
+                <a href="" class="text-[#4232c2] underline">Icons 8</a>.
+              </p>
+              <div class="mt-8">
+                <a
+                  href=""
+                  class="inline-block border border-[#4232c2] text-[#4232c2] rounded-full px-8 py-3 text-[16px]"
+                >
+                  Get Started
+                </a>
+              </div>
+            </div>
+            <!-- slide 3 -->
+            <div class="w-full shrink-0">
+              <h1
+                class="text-4xl md:text-6xl font-light leading-tight text-[#6366f1]"
+              >
+                Develop <span class="font-semibold">Strategies</span> for your
+                business
+              </h1>
+              <div class="w-[150px] h-1 bg-[#6366f1] mt-8"></div>
+              <p
+                class="mt-8 max-w-[880px] text-[15px] leading-relaxed text-[rgba(0,0,0,.55)]"
+              >
+                Purple Buzz is a corporate HTML template with Bootstrap 5 Beta
+                1. This CSS template is 100% free to download provided by
+                <a href="" class="text-[#4232c2] underline">TemplateMo</a>.
+                Total 6 HTML pages included in this template. Icon fonts by
+                <a href="" class="text-[#4232c2] underline">Boxicons</a>. Photos
+                are from
+                <a href="" class="text-[#4232c2] underline">Unsplash</a> and
+                <a href="" class="text-[#4232c2] underline">Icons 8</a>.
+              </p>
+              <div class="mt-8">
+                <a
+                  href=""
+                  class="inline-block border border-[#4232c2] text-[#4232c2] rounded-full px-8 py-3 text-[16px]"
+                >
+                  Get Started
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- PREVIOUS button (chevron pointing left) -->
+          <button
+            id="prevBtn"
+            aria-label="Previous slide"
+            class="absolute left-3 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full bg-white/90 text-slate-800 shadow flex items-center justify-center hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-900"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2.5"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M15 19l-7-7 7-7"
+              />
+            </svg>
+          </button>
+
+          <!-- NEXT button (chevron pointing right) -->
+          <button
+            id="nextBtn"
+            aria-label="Next slide"
+            class="absolute right-3 top-1/2 -translate-y-1/2 h-10 w-10 rounded-full bg-white/90 text-slate-800 shadow flex items-center justify-center hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-900"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2.5"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </button>
+        </div>
+        <!-- dots counter-->
+        <!-- <p id="counter" class="mt-4 text-center text-slate-600 font-medium"></p> -->
+        <div class="absolute bottom-14 left-1/2 flex gap-2">
+          <div
+            id="counter-1"
+            class="rounded-2xl w-[30px] h-1 bg-[#6366f1]"
+          ></div>
+          <div
+            id="counter-2"
+            class="rounded-2xl w-[30px] h-1 bg-[#6366f1]"
+          ></div>
+          <div
+            id="counter-3"
+            class="rounded-2xl w-[30px] h-1 bg-[#6366f1]"
+          ></div>
+        </div>
+      </div>
+    </section>
+    <!-- services -->
+    <section>
+      <div class="max-w-[800px] mx-auto px-6 py-16">
+        <div class="text-center">
+          <h1 class="text-4xl font-bold text-[#212529]">Services</h1>
+        </div>
+        <div class="flex items-center gap-4 mt-14 text-2xl text-[#212529]">
+          <i class="fa-solid fa-gift text-xl"></i>
+          Make Success for future
+        </div>
+        <div class="w-[150px] h-1 bg-[#6366f1] mt-3 ml-9"></div>
+        <div
+          class="ml-9 mt-5 text-[15px] leading-relaxed text-[rgba(0,0,0,.55)]"
+        >
+          <p>
+            You are free to use this template for your commercial or business
+            websites. You are not allowed to re-distribute this template ZIP
+            file on any template collection websites. It is too easy to
+            illegally copy and repost this template.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- work -->
+    <section>
+      <div
+        class="bg-[#6366f1] h-[135px] flex items-center justify-center gap-2 md:gap-14 text-white text-[16px] px-4"
+      >
+        <a
+          href=""
+          class="bg-[#4232c2] rounded-full px-5 py-3 shadow-lg shadow-[rgba(0,0,0,.25)]"
+        >
+          All
+        </a>
+        <a href="" class="px-3 py-1 hover:bg-[#4232c2] hover:rounded-full">
+          Graphics
+        </a>
+        <a href="" class="px-3 py-1 hover:bg-[#4232c2] hover:rounded-full">
+          UI/UX
+        </a>
+        <a href="" class="px-3 py-1 hover:bg-[#4232c2] hover:rounded-full">
+          Branding
+        </a>
+      </div>
+
+      <!-- cards -->
+      <div
+        class="max-w-[1120px] mx-auto px-6 py-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12"
+      >
+        <!-- card 1 -->
+        <div
+          class="relative h-[243px] rounded-lg overflow-hidden shadow-md"
+          data-category="uiux"
+        >
+          <img
+            src="./img/services-01.jpg"
+            class="absolute inset-0 w-full h-full object-cover"
+            alt=""
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-transparent from-40% to-black"
+          ></div>
+          <div class="absolute bottom-0 left-0 p-4 text-white">
+            <span
+              class="inline-block border border-white rounded-full px-6 py-1.5 text-[15px]"
+            >
+              UI/UX design
+            </span>
+            <p class="mt-4 text-[15px] leading-relaxed">
+              Lorem ipsum dolor sit amet, consectetur adipisicing
+            </p>
+          </div>
+        </div>
+
+        <!-- card 2 -->
+        <div
+          class="relative h-[243px] rounded-lg overflow-hidden shadow-md"
+          data-category="graphics"
+        >
+          <img
+            src="./img/services-02.jpg"
+            class="absolute inset-0 w-full h-full object-cover"
+            alt=""
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-transparent from-40% to-black"
+          ></div>
+          <div class="absolute bottom-0 left-0 p-4 text-white">
+            <span
+              class="inline-block border border-white rounded-full px-6 py-1.5 text-[15px]"
+            >
+              Social Media
+            </span>
+            <p class="mt-4 text-[15px] leading-relaxed">
+              Lorem ipsum dolor sit amet, consectetur adipisicing
+            </p>
+          </div>
+        </div>
+
+        <!-- card 3 -->
+        <div
+          class="relative h-[243px] rounded-lg overflow-hidden shadow-md"
+          data-category="branding"
+        >
+          <img
+            src="./img/services-03.jpg"
+            class="absolute inset-0 w-full h-full object-cover"
+            alt=""
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-transparent from-40% to-black"
+          ></div>
+          <div class="absolute bottom-0 left-0 p-4 text-white">
+            <span
+              class="inline-block border border-white rounded-full px-6 py-1.5 text-[15px]"
+            >
+              Marketing
+            </span>
+            <p class="mt-4 text-[15px] leading-relaxed">
+              Lorem ipsum dolor sit amet, consectetur adipisicing
+            </p>
+          </div>
+        </div>
+
+        <!-- card 4 -->
+        <div
+          class="relative h-[243px] rounded-lg overflow-hidden shadow-md"
+          data-category="graphics"
+        >
+          <img
+            src="./img/services-04.jpg"
+            class="absolute inset-0 w-full h-full object-cover"
+            alt=""
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-transparent from-40% to-black"
+          ></div>
+          <div class="absolute bottom-0 left-0 p-4 text-white">
+            <span
+              class="inline-block border border-white rounded-full px-6 py-1.5 text-[15px]"
+            >
+              Graphic
+            </span>
+            <p class="mt-4 text-[15px] leading-relaxed">
+              Lorem ipsum dolor sit amet, consectetur adipisicing
+            </p>
+          </div>
+        </div>
+
+        <!-- card 5 -->
+        <div
+          class="relative h-[243px] rounded-lg overflow-hidden shadow-md"
+          data-category="branding"
+        >
+          <img
+            src="./img/services-05.jpg"
+            class="absolute inset-0 w-full h-full object-cover"
+            alt=""
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-transparent from-40% to-black"
+          ></div>
+          <div class="absolute bottom-0 left-0 p-4 text-white">
+            <span
+              class="inline-block border border-white rounded-full px-6 py-1.5 text-[15px]"
+            >
+              Digital Marketing
+            </span>
+            <p class="mt-4 text-[15px] leading-relaxed">
+              Lorem ipsum dolor sit amet, consectetur adipisicing
+            </p>
+          </div>
+        </div>
+
+        <!-- card 6 -->
+        <div
+          class="relative h-[243px] rounded-lg overflow-hidden shadow-md"
+          data-category="uiux"
+        >
+          <img
+            src="./img/services-06.jpg"
+            class="absolute inset-0 w-full h-full object-cover"
+            alt=""
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-transparent from-40% to-black"
+          ></div>
+          <div class="absolute bottom-0 left-0 p-4 text-white">
+            <span
+              class="inline-block border border-white rounded-full px-6 py-1.5 text-[15px]"
+            >
+              Market Research
+            </span>
+            <p class="mt-4 text-[15px] leading-relaxed">
+              Lorem ipsum dolor sit amet, consectetur adipisicing
+            </p>
+          </div>
+        </div>
+
+        <!-- card 7 -->
+        <div
+          class="relative h-[243px] rounded-lg overflow-hidden shadow-md"
+          data-category="graphics"
+        >
+          <img
+            src="./img/services-07.jpg"
+            class="absolute inset-0 w-full h-full object-cover"
+            alt=""
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-transparent from-40% to-black"
+          ></div>
+          <div class="absolute bottom-0 left-0 p-4 text-white">
+            <span
+              class="inline-block border border-white rounded-full px-6 py-1.5 text-[15px]"
+            >
+              Business
+            </span>
+            <p class="mt-4 text-[15px] leading-relaxed">
+              Lorem ipsum dolor sit amet, consectetur adipisicing
+            </p>
+          </div>
+        </div>
+
+        <!-- card 8 -->
+        <div
+          class="relative h-[243px] rounded-lg overflow-hidden shadow-md"
+          data-category="branding"
+        >
+          <img
+            src="./img/services-08.jpg"
+            class="absolute inset-0 w-full h-full object-cover"
+            alt=""
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-transparent from-40% to-black"
+          ></div>
+          <div class="absolute bottom-0 left-0 p-4 text-white">
+            <span
+              class="inline-block border border-white rounded-full px-6 py-1.5 text-[15px]"
+            >
+              Branding
+            </span>
+            <p class="mt-4 text-[15px] leading-relaxed">
+              Lorem ipsum dolor sit amet, consectetur adipisicing
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- great  -->
+    <section class="bg-[#6366f1] text-white">
+      <div
+        class="max-w-[1120px] mx-auto px-6 py-12 flex flex-col md:flex-row items-center justify-between gap-8 text-center"
+      >
+        <div class="text-8xl text-[#f8f9ff]">
+          <i class="fa-solid fa-box-archive"></i>
+        </div>
+        <div>
+          <h3 class="text-2xl">Great transformations successful</h3>
+          <p class="mt-2 text-[16px]">
+            Quis ipsum suspendisse ultrices gravida.
+          </p>
+        </div>
+        <a
+          href=""
+          class="bg-[#4232c2] rounded-full px-8 py-4 text-[16px] shadow-lg shadow-[rgba(0,0,0,.25)]"
+        >
+          View Our Work
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="">
+        <h1 class="text-center text-3xl mt-8">Recent Works</h1>
+      </div>
+      <div class="">
+        <div
+          class="grid grid-cols-1 justify-center gap-0 py-0 md:grid md:grid-cols-3"
+        >
+          <div
+            class="relative p-16 rounded-lg overflow-hidden"
+            data-category="branding"
+          >
+            <img src="./img/recent-work-01.jpg" class="rounded-md" alt="" />
+            <div class="absolute bottom-12 left-0 p-4 text-white">
+              <h1 class="text-xl">Social Media</h1>
+              <p class="mt-4 text-[15px] leading-relaxed">
+                Ulamco Laboris nisi ut aliquip ex
+              </p>
+            </div>
+          </div>
+          <div
+            class="relative p-16 rounded-lg overflow-hidden"
+            data-category="branding"
+          >
+            <img src="./img/recent-work-02.jpg" class="rounded-md" alt="" />
+          </div>
+          <div
+            class="relative p-16 rounded-lg overflow-hidden"
+            data-category="branding"
+          >
+            <img src="./img/recent-work-03.jpg" class="rounded-md" alt="" />
+          </div>
+          <div
+            class="relative p-16 rounded-lg overflow-hidden"
+            data-category="branding"
+          >
+            <img src="./img/recent-work-04.jpg" class="rounded-md" alt="" />
+            <div class="absolute bottom-12 left-0 p-4 text-white">
+              <h1 class="text-xl">Social Media</h1>
+              <p class="mt-4 text-[15px] leading-relaxed ab">
+                Ulamco Laboris nisi ut aliquip ex
+              </p>
+            </div>
+          </div>
+          <div
+            class="relative p-16 rounded-lg overflow-hidden"
+            data-category="branding"
+          >
+            <img src="./img/recent-work-05.jpg" class="rounded-md" alt="" />
+            <div class="absolute bottom-12 left-0 p-4 text-white">
+              <h1 class="text-xl">Social Media</h1>
+              <p class="mt-4 text-[15px] leading-relaxed ab">
+                Ulamco Laboris nisi ut aliquip ex
+              </p>
+            </div>
+          </div>
+          <div
+            class="relative p-16 rounded-lg overflow-hidden"
+            data-category="branding"
+          >
+            <img src="./img/recent-work-06.jpg" class="rounded-md" alt="" />
+            <div class="absolute bottom-12 left-0 p-4 text-white">
+              <h1 class="text-xl">Social Media</h1>
+              <p class="mt-4 text-[15px] leading-relaxed ab">
+                Ulamco Laboris nisi ut aliquip ex
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- footer -->
+    <footer class="bg-[#6366f1] text-white">
+      <div
+        class="max-w-[1120px] mx-auto px-6 lg:px-14 xl:px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10"
+      >
+        <div>
+          <a href="" class="text-xl font-semibold flex items-center gap-2">
+            <i class="fa-regular fa-building"></i>
+            Purple <span class="font-bold">Buzz</span>
+          </a>
+          <p class="mt-6 text-[16px] leading-relaxed">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+            eiusmod tempor incididunt ut.
+          </p>
+          <div class="flex gap-4 mt-6 text-3xl">
+            <a href=""><i class="fa-brands fa-square-facebook"></i></a>
+            <a href=""><i class="fa-brands fa-linkedin"></i></a>
+            <a href=""><i class="fa-brands fa-square-whatsapp"></i></a>
+            <a href=""><i class="fa-brands fa-flickr"></i></a>
+            <a href=""><i class="fa-brands fa-m"></i></a>
+          </div>
+        </div>
+
+        <!-- company -->
+        <div>
+          <h3 class="text-2xl">Our Company</h3>
+          <div class="flex flex-col gap-2 mt-5">
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Home</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>About Us</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Work</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Price</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Contact</a
+            >
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-2xl">Our Works</h3>
+          <div class="flex flex-col gap-2 mt-5">
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Branding</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Business</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Marketing</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Social
+              Media</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Digital
+              Solution</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Graphic</a
+            >
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-2xl">For Client</h3>
+          <div class="flex flex-col gap-2 mt-5">
+            <a href=""
+              ><i class="fa-solid fa-phone text-sm mr-2"></i>010-020-0340</a
+            >
+            <a href=""
+              ><i class="fa-regular fa-envelope text-sm mr-2"></i
+              >info@company.com</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="bg-[#4232c2]">
+        <div
+          class="max-w-[1120px] mx-auto px-6 lg:px-14 xl:px-6 h-[77px] flex flex-col sm:flex-row justify-center sm:justify-between items-center text-[16px]"
+        >
+          <p>© Copyright 2021 Purple Buzz Company. All Rights Reserved.</p>
+          <p>Designed by <span class="font-semibold">Code.den.io</span></p>
+        </div>
+      </div>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>

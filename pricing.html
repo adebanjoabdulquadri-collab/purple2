@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>purple</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  </head>
+  <body>
+    <header class="top-0 sticky z-50 bg-white">
+      <nav
+        class="flex justify-between items-center text-center h-[70px] shadow-2xl shadow-[rgba(0,0,0,.15)]"
+      >
+        <!-- medium screen -->
+        <div class="hidden md:flex w-full justify-center">
+          <div class="">
+            <a
+              href=""
+              class="text-2xl font-semibold pl-4 lg:pl-10 xl:pl-36 flex items-center text-center"
+            >
+              <img
+                src="./img/apple-icon.png "
+                class="h-6 w-6 items-center flex"
+                alt=""
+              />
+              Purple <span class="text-[#4232c2]">Buzz</span>
+            </a>
+          </div>
+          <div
+            class="flex items-center text-center justify-center gap-2 lg:gap-6 xl:gap-14 pl-4 lg:pl-10 xl:pl-28 text-[rgba(0,0,0,.55)] text-[16px]"
+          >
+            <a
+              href="./index.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+              >Home
+            </a>
+            <a
+              href="./about.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+            >
+              About
+            </a>
+            <a
+              href="./work.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+            >
+              Work
+            </a>
+            <a
+              href="./pricing.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+            >
+              Pricing
+            </a>
+            <a
+              href="./contact.html"
+              class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+            >
+              Contact
+            </a>
+          </div>
+          <!-- nav-icons -->
+          <div
+            class="flex items-center gap-4 lg:gap-6 xl:gap-8 pl-4 lg:pl-6 xl:pl-16 text-xl text-[#4232c2]"
+          >
+            <a href=""><i class="fa-regular fa-bell"></i></a>
+            <a href=""><i class="fa-solid fa-gear"></i></a>
+            <a href=""><i class="fa-regular fa-circle-user"></i></a>
+          </div>
+        </div>
+        <!-- mobile  -->
+        <div class="md:hidden flex justify-between w-full z-50 pr-6">
+          <div class="">
+            <a
+              href=""
+              class="text-2xl font-semibold pl-6 flex items-center text-center"
+            >
+              <img
+                src="./img/apple-icon.png "
+                class="h-6 w-6 items-center flex"
+                alt=""
+              />
+              Purple <span class="text-[#4232c2]">Buzz</span>
+            </a>
+          </div>
+          <div class="flex">
+            <button
+              id="menuBtn"
+              class="text-2xl text-[rgba(0,0,0,.55)] md:hidden"
+            >
+              ☰
+            </button>
+          </div>
+        </div>
+      </nav>
+      <!-- mobile menu -->
+      <div
+        id="mobileMenu"
+        class="hidden md:hidden flex-col items-center gap-4 py-6 text-[rgba(0,0,0,.55)] text-[16px]"
+      >
+        <a
+          href="./index.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          Home
+        </a>
+        <a
+          href="./about.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          About
+        </a>
+        <a
+          href="./work.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          Work
+        </a>
+        <a
+          href="./pricing.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          Pricing
+        </a>
+        <a
+          href="./contact.html"
+          class="hover:bg-[#4232c2] hover:rounded-full hover:text-white px-3 py-1"
+        >
+          Contact
+        </a>
+        <!-- nav-icons -->
+        <div
+          class="flex items-center justify-around w-full mt-4 text-xl text-[#4232c2]"
+        >
+          <a href=""><i class="fa-regular fa-bell"></i></a>
+          <a href=""><i class="fa-solid fa-gear"></i></a>
+          <a href=""><i class="fa-regular fa-circle-user"></i></a>
+        </div>
+      </div>
+    </header>
+        <!-- pricing -->
+    <section>
+      <div class="max-w-[1120px] mx-auto px-6 py-16">
+        <div class="text-center">
+          <h1 class="text-4xl font-bold text-[#212529]">Pricing</h1>
+          <p class="mt-2 text-[16px] text-[#212529]">
+            Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+            facilisis.
+          </p>
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 items-center text-center"
+        >
+          <!-- free -->
+          <div
+            class="bg-white rounded-2xl shadow-lg shadow-[rgba(0,0,0,.1)] px-8 py-12 md:h-[440px] flex flex-col items-center"
+          >
+            <i class="fa-solid fa-box-open text-5xl text-[#6366f1]"></i>
+            <h3 class="text-xl font-semibold text-[#212529] mt-4">Free Plan</h3>
+            <p class="mt-4 text-[15px] text-[#212529]">$0</p>
+            <div
+              class="mt-4 flex flex-col items-start gap-1 text-[16px] text-[rgba(0,0,0,.65)]"
+            >
+              <p>
+                <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i>5
+                Users
+              </p>
+              <p>
+                <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i>2
+                TB space
+              </p>
+              <p>
+                <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                >Community Forums
+              </p>
+              <p>
+                <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                >Email Support
+              </p>
+            </div>
+            <a
+              href=""
+              class="mt-auto border border-[#4232c2] text-[#4232c2] rounded-full px-8 py-2 text-[16px]"
+            >
+              Get Now
+            </a>
+          </div>
+
+          <!-- standard -->
+          <div
+            class="bg-[#6366f1] text-white rounded-2xl shadow-lg shadow-[rgba(0,0,0,.1)] px-8 py-12 md:h-[528px] flex flex-col items-center"
+          >
+            <i class="fa-solid fa-box-open text-5xl"></i>
+            <h3 class="text-xl font-semibold mt-4">Standard Plan</h3>
+            <p class="mt-4 text-[15px]">$120/Year</p>
+            <div class="mt-4 flex flex-col items-start gap-1 text-[16px]">
+              <p>
+                <i class="fa-solid fa-circle text-xs mr-3"></i>25 to 99 Users
+              </p>
+              <p><i class="fa-solid fa-circle text-xs mr-3"></i>10 TB space</p>
+              <p><i class="fa-solid fa-circle text-xs mr-3"></i>Source Files</p>
+              <p><i class="fa-solid fa-circle text-xs mr-3"></i>Live Chat</p>
+            </div>
+            <a
+              href=""
+              class="mt-auto border border-white rounded-full px-8 py-2 text-[16px]"
+            >
+              Get Now
+            </a>
+          </div>
+
+          <!-- enterprise -->
+          <div
+            class="bg-white rounded-2xl shadow-lg shadow-[rgba(0,0,0,.1)] px-8 py-12 md:h-[440px] flex flex-col items-center"
+          >
+            <i class="fa-solid fa-box-open text-5xl text-[#6366f1]"></i>
+            <h3 class="text-xl font-semibold text-[#212529] mt-4">
+              Enterprise
+            </h3>
+            <p class="mt-4 text-[15px] text-[#212529]">$840/Year</p>
+            <div
+              class="mt-4 flex flex-col items-start gap-1 text-[16px] text-[rgba(0,0,0,.65)]"
+            >
+              <p>
+                <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                >100 users or more
+              </p>
+              <p>
+                <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i>80
+                TB space
+              </p>
+              <p>
+                <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                >Full Access Sources
+              </p>
+              <p>
+                <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                >Live Chat
+              </p>
+              <p>
+                <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                >Customizations
+              </p>
+            </div>
+            <a
+              href=""
+              class="mt-auto border border-[#4232c2] text-[#4232c2] rounded-full px-8 py-2 text-[16px]"
+            >
+              Get Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- our pricing -->
+    <section class="bg-[#f8f9ff]">
+      <div class="max-w-[1120px] mx-auto px-6 py-16">
+        <div class="text-center">
+          <h1 class="text-4xl font-bold text-[#212529]">Our Pricing</h1>
+          <p class="mt-2 text-[16px] text-[rgba(0,0,0,.65)]">
+            Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+            facilisis.
+          </p>
+        </div>
+        <div class="max-w-[930px] mx-auto mt-16 flex flex-col gap-12">
+          <!-- free -->
+          <div
+            class="bg-white rounded-2xl shadow-lg shadow-[rgba(0,0,0,.1)] overflow-hidden flex flex-col md:flex-row md:h-[209px]"
+          >
+            <div
+              class="bg-[#6366f1] text-white md:w-[232px] py-8 flex flex-col items-center justify-center"
+            >
+              <i class="fa-solid fa-box-open text-6xl"></i>
+              <h3 class="text-xl font-semibold mt-3">Free</h3>
+            </div>
+            <div
+              class="flex-1 flex flex-col md:flex-row items-center justify-around gap-6 py-8"
+            >
+              <div
+                class="flex flex-col gap-1 text-[16px] text-[rgba(0,0,0,.65)]"
+              >
+                <p>
+                  <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                  >5 Users
+                </p>
+                <p>
+                  <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                  >2 TB space
+                </p>
+                <p>
+                  <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                  >Community Forums
+                </p>
+              </div>
+              <div class="text-center">
+                <p class="text-[16px] text-[#212529]">$0</p>
+                <a
+                  href=""
+                  class="inline-block mt-3 border border-[#4232c2] text-[#4232c2] rounded-full px-8 py-2 text-[16px]"
+                >
+                  Get Now
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- standard -->
+          <div
+            class="bg-white rounded-2xl shadow-lg shadow-[rgba(0,0,0,.1)] overflow-hidden flex flex-col md:flex-row md:h-[209px]"
+          >
+            <div
+              class="bg-[#6366f1] text-white md:w-[232px] py-8 flex flex-col items-center justify-center"
+            >
+              <i class="fa-solid fa-box-open text-6xl"></i>
+              <h3 class="text-xl font-semibold mt-3">Standard</h3>
+            </div>
+            <div
+              class="flex-1 flex flex-col md:flex-row items-center justify-around gap-6 py-8"
+            >
+              <div
+                class="flex flex-col gap-1 text-[16px] text-[rgba(0,0,0,.65)]"
+              >
+                <p>
+                  <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                  >25 to 99 Users
+                </p>
+                <p>
+                  <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                  >10 TB space
+                </p>
+                <p>
+                  <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                  >Live Chat
+                </p>
+              </div>
+              <div class="text-center">
+                <p class="text-[16px] text-[#212529]">$120/Year</p>
+                <a
+                  href=""
+                  class="inline-block mt-3 border border-[#4232c2] text-[#4232c2] rounded-full px-8 py-2 text-[16px]"
+                >
+                  Get Now
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- enterprise -->
+          <div
+            class="bg-white rounded-2xl shadow-lg shadow-[rgba(0,0,0,.1)] overflow-hidden flex flex-col md:flex-row md:h-[209px]"
+          >
+            <div
+              class="bg-[#6366f1] text-white md:w-[232px] py-8 flex flex-col items-center justify-center"
+            >
+              <i class="fa-solid fa-box-open text-6xl"></i>
+              <h3 class="text-xl font-semibold mt-3">Enterprise</h3>
+            </div>
+            <div
+              class="flex-1 flex flex-col md:flex-row items-center justify-around gap-6 py-8"
+            >
+              <div
+                class="flex flex-col gap-1 text-[16px] text-[rgba(0,0,0,.65)]"
+              >
+                <p>
+                  <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                  >100 users or more
+                </p>
+                <p>
+                  <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                  >80 TB space
+                </p>
+                <p>
+                  <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                  >Full Access
+                </p>
+                <p>
+                  <i class="fa-solid fa-circle text-[#212529] text-xs mr-3"></i
+                  >Customizations
+                </p>
+              </div>
+              <div class="text-center">
+                <p class="text-[16px] text-[#212529]">$840/Year</p>
+                <a
+                  href=""
+                  class="inline-block mt-3 border border-[#4232c2] text-[#4232c2] rounded-full px-8 py-2 text-[16px]"
+                >
+                  Get Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- pricing 3: illustration + list -->
+    <section>
+      <div class="max-w-[1120px] mx-auto px-6 py-16">
+        <div class="text-center">
+          <h1 class="text-4xl font-bold text-[#212529]">Pricing</h1>
+          <p class="mt-2 text-[16px] text-[rgba(0,0,0,.65)]">
+            Vector illustration from
+            <a href="" class="text-[#4232c2] underline">StorySet</a>.
+            Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+            facilisis.
+          </p>
+        </div>
+        <div
+          class="flex flex-col md:flex-row items-center gap-12 mt-16 md:mt-24"
+        >
+          <div class="md:w-1/2">
+            <img src="./img/pricing.svg" class="w-full" alt="" />
+          </div>
+          <div class="md:w-1/2">
+            <div class="flex flex-col gap-1">
+              <!-- free -->
+              <div
+                class="bg-white rounded shadow-md shadow-[rgba(0,0,0,.15)] px-8 py-5 flex items-center justify-between gap-4"
+              >
+                <i class="fa-solid fa-box-open text-5xl text-[#6366f1]"></i>
+                <div class="text-center">
+                  <h3 class="text-xl font-semibold text-[#212529]">Free</h3>
+                  <p class="text-[16px] text-[rgba(0,0,0,.65)]">
+                    Deserunt mollit laborum.
+                  </p>
+                </div>
+                <span
+                  class="bg-[#4232c2] text-white rounded-full px-6 py-2 text-[16px]"
+                >
+                  $0
+                </span>
+              </div>
+              <!-- standard -->
+              <div
+                class="bg-white rounded shadow-md shadow-[rgba(0,0,0,.15)] px-8 py-5 flex items-center justify-between gap-4"
+              >
+                <i class="fa-solid fa-box-open text-5xl text-[#6366f1]"></i>
+                <div class="text-center">
+                  <h3 class="text-xl font-semibold text-[#212529]">Standard</h3>
+                  <p class="text-[16px] text-[rgba(0,0,0,.65)]">
+                    Adipiscing elit, sed do
+                  </p>
+                </div>
+                <span
+                  class="bg-[#4232c2] text-white rounded-full px-6 py-2 text-[16px]"
+                >
+                  $120/Year
+                </span>
+              </div>
+              <!-- enterprise -->
+              <div
+                class="bg-white rounded shadow-md shadow-[rgba(0,0,0,.15)] px-8 py-5 flex items-center justify-between gap-4"
+              >
+                <i class="fa-solid fa-box-open text-5xl text-[#6366f1]"></i>
+                <div class="text-center">
+                  <h3 class="text-xl font-semibold text-[#212529]">
+                    Enterprise
+                  </h3>
+                  <p class="text-[16px] text-[rgba(0,0,0,.65)]">
+                    Sed do eiusmod tempor
+                  </p>
+                </div>
+                <span
+                  class="bg-[#4232c2] text-white rounded-full px-6 py-2 text-[16px]"
+                >
+                  $840/Year
+                </span>
+              </div>
+            </div>
+            <div class="text-center mt-8">
+              <a
+                href=""
+                class="inline-block border border-[#4232c2] text-[#4232c2] rounded px-8 py-2 text-[16px]"
+              >
+                Get Now
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- footer -->
+    <footer class="bg-[#6366f1] text-white">
+      <div
+        class="max-w-[1120px] mx-auto px-6 lg:px-14 xl:px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10"
+      >
+        <div>
+          <a href="" class="text-xl font-semibold flex items-center gap-2">
+            <i class="fa-regular fa-building"></i>
+            Purple <span class="font-bold">Buzz</span>
+          </a>
+          <p class="mt-6 text-[16px] leading-relaxed">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+            eiusmod tempor incididunt ut.
+          </p>
+          <div class="flex gap-4 mt-6 text-3xl">
+            <a href=""><i class="fa-brands fa-square-facebook"></i></a>
+            <a href=""><i class="fa-brands fa-linkedin"></i></a>
+            <a href=""><i class="fa-brands fa-square-whatsapp"></i></a>
+            <a href=""><i class="fa-brands fa-flickr"></i></a>
+            <a href=""><i class="fa-brands fa-m"></i></a>
+          </div>
+        </div>
+
+        <!-- company -->
+        <div>
+          <h3 class="text-2xl">Our Company</h3>
+          <div class="flex flex-col gap-2 mt-5">
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Home</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>About Us</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Work</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Price</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Contact</a
+            >
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-2xl">Our Works</h3>
+          <div class="flex flex-col gap-2 mt-5">
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Branding</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Business</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Marketing</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Social
+              Media</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Digital
+              Solution</a
+            >
+            <a href=""
+              ><i class="fa-solid fa-angle-right text-xs mr-3"></i>Graphic</a
+            >
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-2xl">For Client</h3>
+          <div class="flex flex-col gap-2 mt-5">
+            <a href=""
+              ><i class="fa-solid fa-phone text-sm mr-2"></i>010-020-0340</a
+            >
+            <a href=""
+              ><i class="fa-regular fa-envelope text-sm mr-2"></i
+              >info@company.com</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-[#4232c2]">
+        <div
+          class="max-w-[1120px] mx-auto px-6 lg:px-14 xl:px-6 h-[77px] flex flex-col sm:flex-row justify-center sm:justify-between items-center text-[16px]"
+        >
+          <p>© Copyright 2021 Purple Buzz Company. All Rights Reserved.</p>
+          <p>Designed by <span class="font-semibold">Code.den.io</span></p>
+        </div>
+      </div>
+    </footer>
+      <script src="./script.js"></script>
+  </body>
+</html>
